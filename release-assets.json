@@ -1,0 +1,27 @@
+{
+  "release": "packages",
+  "assets": [
+    {
+      "tool": "gioco-italtech",
+      "version": "1.0.11",
+      "platform": "android",
+      "kind": "apk",
+      "filename": "gioco-italtech-1.0.11-universal.apk",
+      "size": 120130494,
+      "sha256": "493ef7f1ab9682b062c7eec062781dcb1d9cf8c6b4634768940dc1afa23dfa23",
+      "package": "it.italtech.gioco",
+      "updatedAt": "2026-12-21T21:12:18.378Z"
+    },
+    {
+      "tool": "video-editor-larice",
+      "version": "5.6.4",
+      "platform": "android",
+      "kind": "apk",
+      "filename": "video-editor-larice-5.6.4-universal.apk",
+      "size": 392031194,
+      "sha256": "f508207570fc967128dfa07a8b0fb05aef99c5db528f957b1fdd5dab5a4a2dba",
+      "package": "it.italtech.videoeditor",
+      "updatedAt": "2026-12-21T21:12:19.115Z"
+    }
+  ]
+}
